@@ -1,0 +1,63 @@
+============================================================
+SALES ANALYTICS REPORT
+============================================================
+
+Generated On: 2026-01-20 07:31:48
+Total Records Processed: 2
+
+OVERALL SUMMARY
+------------------------------------------------------------
+Total Revenue: $1,712.00
+Total Transactions: 2
+Average Order Value: $856.00
+
+REGION-WISE PERFORMANCE
+------------------------------------------------------------
+Region: North
+  Total Sales: $1,712.00
+  Transaction Count: 2
+  Percentage: 100.00%
+
+TOP 10 PRODUCTS BY QUANTITY
+------------------------------------------------------------
+1. USB Cable
+   Quantity Sold: 4
+   Total Revenue: $944.00
+
+2. Mouse
+   Quantity Sold: 1
+   Total Revenue: $768.00
+
+TOP 10 CUSTOMERS
+------------------------------------------------------------
+1. Customer ID: 
+   Total Spent: $944.00
+   Purchase Count: 1
+   Avg Order Value: $944.00
+
+2. Customer ID: C003
+   Total Spent: $768.00
+   Purchase Count: 1
+   Avg Order Value: $768.00
+
+DAILY SALES TRENDS
+------------------------------------------------------------
+Date: 2024-12-23
+  Revenue: $768.00
+  Transactions: 1
+  Unique Customers: 1
+
+Date: 2024-12-26
+  Revenue: $944.00
+  Transactions: 1
+  Unique Customers: 1
+
+API ENRICHMENT SUMMARY
+------------------------------------------------------------
+Total Transactions: 2
+Successfully Enriched: 0
+Enrichment Rate: 0.00%
+
+============================================================
+END OF REPORT
+============================================================

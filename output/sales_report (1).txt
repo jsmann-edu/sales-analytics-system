@@ -1,0 +1,275 @@
+============================================================
+SALES ANALYTICS REPORT
+============================================================
+
+Generated On: 2026-01-20 07:44:08
+Total Records Processed: 73
+
+OVERALL SUMMARY
+------------------------------------------------------------
+Total Revenue: $3,548,613.00
+Total Transactions: 73
+Average Order Value: $48,611.14
+
+REGION-WISE PERFORMANCE
+------------------------------------------------------------
+Region: North
+  Total Sales: $1,322,549.00
+  Transaction Count: 22
+  Percentage: 37.27%
+
+Region: South
+  Total Sales: $896,796.00
+  Transaction Count: 14
+  Percentage: 25.27%
+
+Region: West
+  Total Sales: $848,902.00
+  Transaction Count: 19
+  Percentage: 23.92%
+
+Region: East
+  Total Sales: $467,969.00
+  Transaction Count: 17
+  Percentage: 13.19%
+
+Region: 
+  Total Sales: $12,397.00
+  Transaction Count: 1
+  Percentage: 0.35%
+
+TOP 10 PRODUCTS BY QUANTITY
+------------------------------------------------------------
+1. Mouse
+   Quantity Sold: 61
+   Total Revenue: $40,297.00
+
+2. Wireless Mouse
+   Quantity Sold: 52
+   Total Revenue: $62,378.00
+
+3. USB Cable
+   Quantity Sold: 37
+   Total Revenue: $8,566.00
+
+4. Webcam
+   Quantity Sold: 35
+   Total Revenue: $128,187.00
+
+5. Monitor
+   Quantity Sold: 30
+   Total Revenue: $493,759.00
+
+6. Laptop Charger
+   Quantity Sold: 28
+   Total Revenue: $55,556.00
+
+7. Laptop,Premium
+   Quantity Sold: 27
+   Total Revenue: $2,069,871.00
+
+8. Headphones
+   Quantity Sold: 23
+   Total Revenue: $102,422.00
+
+9. Keyboard
+   Quantity Sold: 19
+   Total Revenue: $33,856.00
+
+10. Wireless Mouse,Gaming
+   Quantity Sold: 17
+   Total Revenue: $15,923.00
+
+TOP 10 CUSTOMERS
+------------------------------------------------------------
+1. Customer ID: C004
+   Total Spent: $857,124.00
+   Purchase Count: 3
+   Avg Order Value: $285,708.00
+
+2. Customer ID: C017
+   Total Spent: $762,460.00
+   Purchase Count: 1
+   Avg Order Value: $762,460.00
+
+3. Customer ID: C010
+   Total Spent: $457,186.00
+   Purchase Count: 3
+   Avg Order Value: $152,395.33
+
+4. Customer ID: C024
+   Total Spent: $261,848.00
+   Purchase Count: 3
+   Avg Order Value: $87,282.67
+
+5. Customer ID: C008
+   Total Spent: $216,176.00
+   Purchase Count: 5
+   Avg Order Value: $43,235.20
+
+6. Customer ID: C023
+   Total Spent: $165,391.00
+   Purchase Count: 2
+   Avg Order Value: $82,695.50
+
+7. Customer ID: C003
+   Total Spent: $118,144.00
+   Purchase Count: 3
+   Avg Order Value: $39,381.33
+
+8. Customer ID: C005
+   Total Spent: $112,405.00
+   Purchase Count: 4
+   Avg Order Value: $28,101.25
+
+9. Customer ID: C013
+   Total Spent: $75,919.00
+   Purchase Count: 3
+   Avg Order Value: $25,306.33
+
+10. Customer ID: C009
+   Total Spent: $64,707.00
+   Purchase Count: 6
+   Avg Order Value: $10,784.50
+
+DAILY SALES TRENDS
+------------------------------------------------------------
+Date: 2024-12-01
+  Revenue: $123,969.00
+  Transactions: 3
+  Unique Customers: 2
+
+Date: 2024-12-02
+  Revenue: $882,906.00
+  Transactions: 5
+  Unique Customers: 5
+
+Date: 2024-12-03
+  Revenue: $61,851.00
+  Transactions: 5
+  Unique Customers: 5
+
+Date: 2024-12-05
+  Revenue: $257.00
+  Transactions: 1
+  Unique Customers: 1
+
+Date: 2024-12-06
+  Revenue: $34,072.00
+  Transactions: 1
+  Unique Customers: 1
+
+Date: 2024-12-07
+  Revenue: $204,912.00
+  Transactions: 10
+  Unique Customers: 7
+
+Date: 2024-12-08
+  Revenue: $70,383.00
+  Transactions: 3
+  Unique Customers: 3
+
+Date: 2024-12-09
+  Revenue: $25,339.00
+  Transactions: 4
+  Unique Customers: 4
+
+Date: 2024-12-10
+  Revenue: $1,550.00
+  Transactions: 1
+  Unique Customers: 1
+
+Date: 2024-12-11
+  Revenue: $13,207.00
+  Transactions: 2
+  Unique Customers: 2
+
+Date: 2024-12-13
+  Revenue: $417,923.00
+  Transactions: 3
+  Unique Customers: 3
+
+Date: 2024-12-14
+  Revenue: $45,349.00
+  Transactions: 2
+  Unique Customers: 2
+
+Date: 2024-12-15
+  Revenue: $818,960.00
+  Transactions: 1
+  Unique Customers: 1
+
+Date: 2024-12-16
+  Revenue: $3,020.00
+  Transactions: 1
+  Unique Customers: 1
+
+Date: 2024-12-17
+  Revenue: $114,356.00
+  Transactions: 1
+  Unique Customers: 1
+
+Date: 2024-12-18
+  Revenue: $81,284.00
+  Transactions: 2
+  Unique Customers: 1
+
+Date: 2024-12-20
+  Revenue: $594.00
+  Transactions: 1
+  Unique Customers: 1
+
+Date: 2024-12-21
+  Revenue: $25,992.00
+  Transactions: 1
+  Unique Customers: 1
+
+Date: 2024-12-22
+  Revenue: $89,645.00
+  Transactions: 6
+  Unique Customers: 6
+
+Date: 2024-12-23
+  Revenue: $768.00
+  Transactions: 1
+  Unique Customers: 1
+
+Date: 2024-12-24
+  Revenue: $161,907.00
+  Transactions: 4
+  Unique Customers: 4
+
+Date: 2024-12-25
+  Revenue: $30,455.00
+  Transactions: 4
+  Unique Customers: 4
+
+Date: 2024-12-26
+  Revenue: $42,626.00
+  Transactions: 3
+  Unique Customers: 2
+
+Date: 2024-12-27
+  Revenue: $119,313.00
+  Transactions: 2
+  Unique Customers: 2
+
+Date: 2024-12-29
+  Revenue: $18,005.00
+  Transactions: 3
+  Unique Customers: 3
+
+Date: 2024-12-30
+  Revenue: $159,970.00
+  Transactions: 3
+  Unique Customers: 3
+
+API ENRICHMENT SUMMARY
+------------------------------------------------------------
+Total Transactions: 73
+Successfully Enriched: 0
+Enrichment Rate: 0.00%
+
+============================================================
+END OF REPORT
+============================================================

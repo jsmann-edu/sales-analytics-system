@@ -1,0 +1,38 @@
+# Sales Analytics System - Requirements
+# Google Colab Edition - Python 3.7+
+# Last Updated: January 20, 2026
+
+# Core Data Processing & Analysis
+pandas>=1.3.0,<2.0.0           # Data manipulation, aggregation, groupby operations
+numpy>=1.19.0,<2.0.0           # Numerical operations (alternative to pandas where needed)
+
+# HTTP & API Integration
+requests>=2.25.0               # API calls to DummyJSON for product enrichment
+
+# Google Colab Integration (Pre-installed, listed for reference)
+# google-colab                 # File upload/download interface (built-in to Colab)
+
+# Data Validation & Parsing
+python-dateutil>=2.8.0         # Date/time parsing and validation
+
+# Optional: Advanced Features (if needed for future enhancements)
+# openpyxl>=3.0.0             # Excel export capability (if adding XLSX output)
+# matplotlib>=3.3.0           # Data visualization (if adding charts to reports)
+# seaborn>=0.11.0             # Statistical data visualization
+
+# Development & Testing (Optional, not needed for execution)
+# pytest>=6.0.0               # Unit testing framework
+# black>=21.0                 # Code formatting
+
+# Notes:
+# 1. All packages are compatible with Google Colab
+# 2. Pre-installed in Colab: pandas, numpy, requests, python-dateutil
+# 3. google.colab.files is built-in and doesn't need pip install
+# 4. Versions specified to ensure compatibility
+# 5. This system does NOT work in VSCode or local environments
+#
+# Installation Command:
+# !pip install -r requirements.txt
+#
+# Verify Installation:
+# python -c "import pandas; import requests; print('All dependencies installed!')"
